@@ -1,0 +1,4 @@
+"control","test","beta","datasets","permutations","rejection_rate","mean_loghr","criterion","result"
+"negative","S0",0,200,,0.075,-0.00951345633976175,"rejection rate in [0.02, 0.09]","PASS"
+"negative","Q2",0,200,200,0.03,,"rejection rate in [0.02, 0.09]","PASS"
+"positive","S0",-0.22314355131421,200,,0.99,-0.226367731837582,"|mean log HR - log 0.80| <= 0.03; power reported","PASS"

@@ -1,0 +1,9 @@
+data/
+manifest.txt
+__pycache__/
+.DS_Store
+.Rhistory
+results/survival/q4_scan.csv
+results/survival/q4_cv.csv
+results/survival/tables/*.html
+results/survival/tables/*.docx

@@ -1,0 +1,91 @@
+question,item,cohort,term,n,events,loghr,se,hr,lo,hi,p,extra
+Q1,S0,pooled,alps,599,468,0.004168218762,0.04792031139,1.004176918,0.9141561628,1.103062391,0.9306855836,reading=consistently null; 90% CI 0.9281-1.0865; primary population deaths=468
+Q1,S0,UCSF-PDGM,alps,293,173,-0.05119723497,0.08121636313,0.9500912608,0.8102775938,1.114029822,0.5284454777,
+Q1,S0,UCSF-PDGM,age,293,173,0.3253645114,0.07743866095,1.384535233,1.189564799,1.611461446,2.650618386e-05,
+Q1,S0,UCSF-PDGM,sex,293,173,0.08257929266,0.159568532,1.086084789,0.7943991127,1.484870954,0.6047958967,
+Q1,S0,UCSF-PDGM,resection_gtr,293,173,-0.6976893248,0.1666493277,0.4977340779,0.3590419643,0.6900007155,2.831997574e-05,
+Q1,S0,UCSF-PDGM,core,293,173,0.02364183246,0.06513653707,1.023923516,0.9012041781,1.163353868,0.716636199,
+Q1,S0,UCSF-PDGM,edema,293,173,0.02645444316,0.07469042011,1.026807468,0.8869771214,1.188681817,0.7231980698,
+Q1,S0,UPENN-GBM,alps,306,295,0.03292149224,0.05808698737,1.033469401,0.9222610962,1.158087451,0.5708759485,
+Q1,S0,UPENN-GBM,age,306,295,0.25452357,0.05807075133,1.289846953,1.151087317,1.445333587,1.170610476e-05,
+Q1,S0,UPENN-GBM,sex,306,295,0.02790184129,0.125340479,1.028294743,0.8043176639,1.314642369,0.8238403119,
+Q1,S0,UPENN-GBM,resection_gtr,306,295,-0.3133080781,0.127551838,0.7310246652,0.5693242848,0.9386514425,0.01403682635,
+Q1,S0,UPENN-GBM,core,306,295,0.1566926333,0.05017438072,1.169636052,1.060088775,1.290503707,0.001790414809,
+Q1,S0,UPENN-GBM,edema,306,295,-0.111432826,0.05397746596,0.8945514799,0.8047475001,0.9943769322,0.03897674339,
+Q2,spec_01,pooled,alps,599,468,-0.01036499709,0.04703425223,0.9896885344,0.9025326271,1.085260926,0.825582032,radius=2.5 mm; frame=reoriented; hemisphere=contralateral; exclusion=primary population; covariates=C1
+Q2,spec_02,pooled,alps,599,468,-0.01800426699,0.04680005042,0.9821568415,0.8960754336,1.076507652,0.7004551418,radius=2.5 mm; frame=reoriented; hemisphere=contralateral; exclusion=primary population; covariates=C2
+Q2,spec_03,pooled,alps,599,468,0.004168218762,0.04792031139,1.004176918,0.9141561628,1.103062391,0.9306855836,radius=2.5 mm; frame=reoriented; hemisphere=contralateral; exclusion=primary population; covariates=C3
+Q2,spec_04,pooled,alps,595,464,-0.007761775872,0.047207723,0.9922682689,0.9045775745,1.088459791,0.8694024868,radius=2.5 mm; frame=reoriented; hemisphere=contralateral; exclusion=5 mm or more from the lesion; covariates=C1
+Q2,spec_05,pooled,alps,595,464,-0.01571881385,0.04701296287,0.9844040819,0.8977510037,1.079421123,0.7381149876,radius=2.5 mm; frame=reoriented; hemisphere=contralateral; exclusion=5 mm or more from the lesion; covariates=C2
+Q2,spec_06,pooled,alps,595,464,0.006640853613,0.0481526612,1.006662953,0.9160020942,1.106296926,0.8903095757,radius=2.5 mm; frame=reoriented; hemisphere=contralateral; exclusion=5 mm or more from the lesion; covariates=C3
+Q2,spec_07,pooled,alps,340,259,-0.05917926556,0.06870192036,0.9425377895,0.8237958331,1.078395215,0.3890223332,radius=2.5 mm; frame=reoriented; hemisphere=bilateral; exclusion=primary population; covariates=C1
+Q2,spec_08,pooled,alps,340,259,-0.05471349381,0.06942708188,0.9467563607,0.8263076858,1.084762519,0.4306549751,radius=2.5 mm; frame=reoriented; hemisphere=bilateral; exclusion=primary population; covariates=C2
+Q2,spec_09,pooled,alps,340,259,-0.040887245,0.06954628384,0.9599373616,0.8376160509,1.100121872,0.5565899119,radius=2.5 mm; frame=reoriented; hemisphere=bilateral; exclusion=primary population; covariates=C3
+Q2,spec_10,pooled,alps,255,193,-0.05814670713,0.09021974238,0.9435115174,0.7905912839,1.126010369,0.5192506601,radius=2.5 mm; frame=reoriented; hemisphere=bilateral; exclusion=5 mm or more from the lesion; covariates=C1
+Q2,spec_11,pooled,alps,255,193,-0.09258787507,0.09372388857,0.9115691032,0.7585979734,1.095386831,0.3232118394,radius=2.5 mm; frame=reoriented; hemisphere=bilateral; exclusion=5 mm or more from the lesion; covariates=C2
+Q2,spec_12,pooled,alps,255,193,-0.06690367125,0.09626397122,0.9352852919,0.7744690448,1.129494565,0.4870539262,radius=2.5 mm; frame=reoriented; hemisphere=bilateral; exclusion=5 mm or more from the lesion; covariates=C3
+Q2,spec_13,pooled,alps,599,468,0.01299722004,0.04669621287,1.013082051,0.9244783233,1.110177725,0.7807547241,radius=2.5 mm; frame=not reoriented; hemisphere=contralateral; exclusion=primary population; covariates=C1
+Q2,spec_14,pooled,alps,599,468,0.008986094437,0.046327206,1.009026591,0.9214437359,1.10493416,0.846199266,radius=2.5 mm; frame=not reoriented; hemisphere=contralateral; exclusion=primary population; covariates=C2
+Q2,spec_15,pooled,alps,599,468,0.04596008292,0.0484785893,1.047032616,0.9521276128,1.151397442,0.3431044592,radius=2.5 mm; frame=not reoriented; hemisphere=contralateral; exclusion=primary population; covariates=C3
+Q2,spec_16,pooled,alps,595,464,0.01562574681,0.04684515245,1.015748467,0.9266409948,1.113424675,0.7387103538,radius=2.5 mm; frame=not reoriented; hemisphere=contralateral; exclusion=5 mm or more from the lesion; covariates=C1
+Q2,spec_17,pooled,alps,595,464,0.01158024176,0.04648848842,1.011647552,0.9235452139,1.108154484,0.8032841068,radius=2.5 mm; frame=not reoriented; hemisphere=contralateral; exclusion=5 mm or more from the lesion; covariates=C2
+Q2,spec_18,pooled,alps,595,464,0.04882420189,0.04864867403,1.05003574,0.95454027,1.155084904,0.3155675628,radius=2.5 mm; frame=not reoriented; hemisphere=contralateral; exclusion=5 mm or more from the lesion; covariates=C3
+Q2,spec_19,pooled,alps,340,259,-0.07748143643,0.07055928924,0.9254442038,0.8059165304,1.062699352,0.2721590871,radius=2.5 mm; frame=not reoriented; hemisphere=bilateral; exclusion=primary population; covariates=C1
+Q2,spec_20,pooled,alps,340,259,-0.08145249667,0.07098980687,0.9217764963,0.8020454825,1.059381204,0.2512233693,radius=2.5 mm; frame=not reoriented; hemisphere=bilateral; exclusion=primary population; covariates=C2
+Q2,spec_21,pooled,alps,340,259,-0.03630262587,0.07258052108,0.9643484125,0.8364756794,1.111769157,0.6169551219,radius=2.5 mm; frame=not reoriented; hemisphere=bilateral; exclusion=primary population; covariates=C3
+Q2,spec_22,pooled,alps,255,193,-0.08166062833,0.08447329787,0.9215846654,0.7809647616,1.087524479,0.3336923029,radius=2.5 mm; frame=not reoriented; hemisphere=bilateral; exclusion=5 mm or more from the lesion; covariates=C1
+Q2,spec_23,pooled,alps,255,193,-0.1163260041,0.08598070125,0.890184972,0.7521307639,1.053579141,0.1760774964,radius=2.5 mm; frame=not reoriented; hemisphere=bilateral; exclusion=5 mm or more from the lesion; covariates=C2
+Q2,spec_24,pooled,alps,255,193,-0.07037413905,0.09027881399,0.9320450402,0.7808928277,1.112454778,0.4356734741,radius=2.5 mm; frame=not reoriented; hemisphere=bilateral; exclusion=5 mm or more from the lesion; covariates=C3
+Q2,spec_25,pooled,alps,597,466,-0.006405908262,0.04745250894,0.9936145658,0.9053704185,1.090459645,0.8926148809,radius=5 mm; frame=reoriented; hemisphere=contralateral; exclusion=primary population; covariates=C1
+Q2,spec_26,pooled,alps,597,466,-0.007209842926,0.04787443902,0.9928160856,0.9038950512,1.090484762,0.8802920456,radius=5 mm; frame=reoriented; hemisphere=contralateral; exclusion=primary population; covariates=C2
+Q2,spec_27,pooled,alps,597,466,0.01813616553,0.0489252553,1.018301625,0.9251905407,1.120783399,0.7108674855,radius=5 mm; frame=reoriented; hemisphere=contralateral; exclusion=primary population; covariates=C3
+Q2,spec_28,pooled,alps,588,458,-0.0005191393796,0.04761461557,0.9994809953,0.9104265336,1.097246426,0.9913008835,radius=5 mm; frame=reoriented; hemisphere=contralateral; exclusion=5 mm or more from the lesion; covariates=C1
+Q2,spec_29,pooled,alps,588,458,-0.005581456487,0.04809206964,0.9944340909,0.9049820399,1.092727941,0.9076067881,radius=5 mm; frame=reoriented; hemisphere=contralateral; exclusion=5 mm or more from the lesion; covariates=C2
+Q2,spec_30,pooled,alps,588,458,0.01859013659,0.04957713121,1.018764009,0.9244287914,1.122725856,0.7076797823,radius=5 mm; frame=reoriented; hemisphere=contralateral; exclusion=5 mm or more from the lesion; covariates=C3
+Q2,spec_31,pooled,alps,336,259,-0.02432473787,0.06878709681,0.9759687243,0.8528727089,1.116831317,0.7236210175,radius=5 mm; frame=reoriented; hemisphere=bilateral; exclusion=primary population; covariates=C1
+Q2,spec_32,pooled,alps,336,259,-0.02387464347,0.06940308686,0.9764081012,0.8522271377,1.118683902,0.7308464855,radius=5 mm; frame=reoriented; hemisphere=bilateral; exclusion=primary population; covariates=C2
+Q2,spec_33,pooled,alps,336,259,0.001639521189,0.07017042364,1.001640866,0.8729369204,1.149320645,0.9813592456,radius=5 mm; frame=reoriented; hemisphere=bilateral; exclusion=primary population; covariates=C3
+Q2,spec_34,pooled,alps,216,167,-0.03858725494,0.09177347636,0.9621477489,0.8037556585,1.151753373,0.6741480194,radius=5 mm; frame=reoriented; hemisphere=bilateral; exclusion=5 mm or more from the lesion; covariates=C1
+Q2,spec_35,pooled,alps,216,167,-0.08414828044,0.09601381493,0.9192949325,0.7616014438,1.109639668,0.380802583,radius=5 mm; frame=reoriented; hemisphere=bilateral; exclusion=5 mm or more from the lesion; covariates=C2
+Q2,spec_36,pooled,alps,216,167,-0.05904125131,0.09758617758,0.9426678821,0.7785620045,1.141364118,0.5451680082,radius=5 mm; frame=reoriented; hemisphere=bilateral; exclusion=5 mm or more from the lesion; covariates=C3
+Q2,spec_37,pooled,alps,597,466,0.01019064112,0.04714412626,1.010242743,0.9210783752,1.108038606,0.828863581,radius=5 mm; frame=not reoriented; hemisphere=contralateral; exclusion=primary population; covariates=C1
+Q2,spec_38,pooled,alps,597,466,0.01120101772,0.04707903553,1.011263984,0.9221271148,1.109017216,0.8119435782,radius=5 mm; frame=not reoriented; hemisphere=contralateral; exclusion=primary population; covariates=C2
+Q2,spec_39,pooled,alps,597,466,0.05145880548,0.04923264864,1.052805816,0.955963628,1.159458428,0.2959226491,radius=5 mm; frame=not reoriented; hemisphere=contralateral; exclusion=primary population; covariates=C3
+Q2,spec_40,pooled,alps,588,458,0.02235354578,0.04720628686,1.022605258,0.9322361875,1.121734522,0.6358358168,radius=5 mm; frame=not reoriented; hemisphere=contralateral; exclusion=5 mm or more from the lesion; covariates=C1
+Q2,spec_41,pooled,alps,588,458,0.02134018662,0.04700103023,1.021569517,0.931666706,1.120147657,0.6498025046,radius=5 mm; frame=not reoriented; hemisphere=contralateral; exclusion=5 mm or more from the lesion; covariates=C2
+Q2,spec_42,pooled,alps,588,458,0.05595297383,0.04944141832,1.05754795,0.9598767143,1.165157619,0.2577595547,radius=5 mm; frame=not reoriented; hemisphere=contralateral; exclusion=5 mm or more from the lesion; covariates=C3
+Q2,spec_43,pooled,alps,336,259,-0.01588506319,0.06793422513,0.984240439,0.8615400824,1.124415754,0.8151169205,radius=5 mm; frame=not reoriented; hemisphere=bilateral; exclusion=primary population; covariates=C1
+Q2,spec_44,pooled,alps,336,259,-0.009221236655,0.06840863861,0.9908211486,0.8664943377,1.132986686,0.8927728703,radius=5 mm; frame=not reoriented; hemisphere=bilateral; exclusion=primary population; covariates=C2
+Q2,spec_45,pooled,alps,336,259,0.04154179901,0.07091180813,1.042416733,0.9071542375,1.197847731,0.5579941736,radius=5 mm; frame=not reoriented; hemisphere=bilateral; exclusion=primary population; covariates=C3
+Q2,spec_46,pooled,alps,216,167,-0.07904448423,0.08586521986,0.9239988202,0.7808773196,1.093352052,0.3572777765,radius=5 mm; frame=not reoriented; hemisphere=bilateral; exclusion=5 mm or more from the lesion; covariates=C1
+Q2,spec_47,pooled,alps,216,167,-0.1164584523,0.08874349139,0.8900670764,0.7479699323,1.059159421,0.1894175313,radius=5 mm; frame=not reoriented; hemisphere=bilateral; exclusion=5 mm or more from the lesion; covariates=C2
+Q2,spec_48,pooled,alps,216,167,-0.08171840621,0.09303976932,0.9215314197,0.7679174772,1.105874241,0.3797717411,radius=5 mm; frame=not reoriented; hemisphere=bilateral; exclusion=5 mm or more from the lesion; covariates=C3
+Q2,median,pooled,alps,,,-0.009793116874,,0.9902546795,,,0.7792207792,"range -0.116458 to 0.055953 (log HR); 95% CI excludes 1 in 0 of 48; B=1000; #T*>=T 389, #T*<=T 611"
+Q3,Hagiwara_UPENN,UPENN-GBM,high,306,295,0.1939338104,0.1283788369,1.214015925,0.9439481066,1.561351367,0.1308809826,cut-off (median) 1.41022; published 0.75 (0.59-0.97); |log HR difference| 0.4816; within 0.15: no
+Q3,Hagiwara_UCSF,UCSF-PDGM,high,293,173,-0.429276805,0.1700823032,0.6509797098,0.4664371504,0.9085352275,0.01160491371,cut-off (median) 1.35008; published 0.67 (0.48-0.93); |log HR difference| 0.0288; within 0.15: yes
+Q3,Kim_UPENN,UPENN-GBM,low,152,147,-0.1382852251,0.1756486101,0.870850268,0.6172073963,1.228728291,0.431116018,cut-off (mean) 1.47418; published 1.35 (1.00-1.83); |log HR difference| 0.4384; within 0.15: no
+Q3,Kim_UCSF,UCSF-PDGM,low,164,93,0.3486590592,0.2269169877,1.417165938,0.9083821996,2.210918815,0.1244146017,cut-off (mean) 1.4338; published 1.62 (1.01-2.58); |log HR difference| 0.1338; within 0.15: yes
+Q3,Nath_UCSF,UCSF-PDGM,alps,175,99,-0.6426152106,0.6886623798,0.5259152449,0.1363720219,2.028178808,0.3507500895,per 1 unit of the index; published 0.92 (0.79-1.07); |log HR difference| 0.5592; within 0.15: no
+Q3,Christodoulou_UCSF,UCSF-PDGM,alps,127,69,-0.2647616023,0.1589823032,0.7673888719,0.5619394412,1.047952212,0.09584241707,per 1 SD (primary-population SD); published 0.90 to 0.93; |log HR difference| 0.1594; within 0.15: no
+Q3,Christodoulou_UCSF,UCSF-PDGM,alps_reversed,127,69,0.2647616023,0.1589823032,1.303120278,0.9542419856,1.779551188,0.09584241707,per 1 SD (primary-population SD); published 0.90 to 0.93; |log HR difference| 0.3373; within 0.15: no
+Q3,Aygun_UPENN,UPENN-GBM,alps,306,295,0.3164004862,0.207698265,1.372179685,0.9133093453,2.061598402,0.1276671501,per 1 unit of the index; published 0.405 (0.227-0.725) per 1 unit; |log HR difference| 1.2203; within 0.15: no
+Q3,Aygun_UPENN,UPENN-GBM,alps_sd,306,295,0.08803946534,0.05779271841,1.092031219,0.9750834896,1.223005204,0.1276671501,per 1 SD (primary-population SD); published 0.758 (0.634-0.906) per 1 SD; |log HR difference| 0.3651; within 0.15: no
+Q4,apparent,UCSF-PDGM,high,293,173,-0.4752563225,0.1938513939,0.6217256738,0.4251989624,0.9090869161,0.01118618975,"cut-off 1.4707196 (index), 0.80363388 (SD units); LR 6.4355"
+Q4,corrected,UCSF-PDGM,high,293,173,,,,,,0.1228771229,122 of 1000 permutations with a smallest p at least as small
+Q4,cv,UCSF-PDGM,high,293,173,-0.1850573179,,0.8310566481,,,,median of 20 log HRs; log HR per repeat -0.1425311847 -0.1501629715 -0.2010840699 -0.1907574358 -0.2506284016 -0.2962007854 0.1317578999 -0.2996946623 -0.08678405301 -0.1867963548 -0.1101937271 -0.3357875966 -0.1441122026 -0.03411907855 -0.1968244236 -0.3132470429 -0.2668515573 -0.1635712545 -0.1231286278 -0.183318281
+Q4,median_split,UCSF-PDGM,high,293,173,-0.3221186348,0.163420551,0.724612221,0.5260194819,0.9981814151,0.04809976092,cut-off 1.3720742 (index); LR p
+Q4,apparent,UPENN-GBM,high,306,295,0.2468016359,0.1347688741,1.279925196,0.9828089776,1.666863598,0.06434537283,"cut-off 1.4353009 (index), -0.51628244 (SD units); LR 3.42168"
+Q4,corrected,UPENN-GBM,high,306,295,,,,,,0.4675324675,467 of 1000 permutations with a smallest p at least as small
+Q4,cv,UPENN-GBM,high,306,295,0.05750503409,,1.059190603,,,,median of 20 log HRs; log HR per repeat -0.05075973371 0.07864181772 0.2183297503 0.09083087533 -0.1071742381 0.1007779157 0.07221793401 0.03284761294 -0.08004956831 0.1502843876 -0.01385409628 0.0532212699 0.1068221175 0.1122847508 0.03567704544 -0.00642452524 0.04535434818 0.06178879828 -0.07968677828 0.08551039463
+Q4,median_split,UPENN-GBM,high,306,295,0.1464900124,0.1220966284,1.157763367,0.9113621031,1.470783139,0.2301691582,cut-off 1.5142563 (index); LR p
+Q5,row_a,pooled,alps,495,388,-0.02096380087,0.05310975455,0.9792544121,0.8824465955,1.086682422,0.6930451139,
+Q5,row_b,pooled,alps,495,388,-0.03928046797,0.05839743022,0.9614810067,0.857497232,1.078074298,0.5011761241,
+Q5,row_c,pooled,ctrl,495,388,0.08874717115,0.05237207598,1.092804329,0.9861959503,1.210937138,0.09016056599,
+Q5,row_d,pooled,alps,495,388,-0.05473614042,0.05634215995,0.9467349201,0.8477540296,1.057272484,0.3313017203,
+Q5,row_d,pooled,ctrl,495,388,0.1057971535,0.05513322881,1.11159637,0.9977405671,1.238444673,0.05499239727,
+Q5,difference,pooled,alps_minus_ctrl,495,388,-0.1605332939,0.09041005905,0.851689467,0.7133851989,1.016806838,0.0757966934,reading=no reading (Q1 not association supported); lo/hi are exp of the limits
+ROB,mgmt,pooled,alps,442,318,-0.0424545549,0.06578010225,0.9584340207,0.8425003627,1.090320922,0.5186672459,
+ROB,ph_split,pooled,alps_0_12m,599,468,-0.1294096165,0.07526861615,0.878613997,0.7581049903,1.018279217,0.08555907142,split at 365.25 days
+ROB,ph_split,pooled,alps_after_12m,599,468,0.08944151563,0.0586954851,1.093563375,0.9747253683,1.226890049,0.1275529944,split at 365.25 days
+ROB,ph_split,pooled,after_minus_before,599,468,0.2188511321,0.09301677539,1.244645975,1.037217454,1.493557207,0.01863197249,"Wald, joint covariance; hr/lo/hi are exp of the log-scale values"
+ROB,interaction,pooled,alps:UPENN-GBM,599,468,0.08411872721,0.0998508675,1.087758033,0.8944150257,1.322895416,0.3995396804,difference UPENN minus UCSF in log HR per SD

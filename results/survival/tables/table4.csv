@@ -1,0 +1,7 @@
+"Model","Term","Estimate","P","n","Deaths"
+"(a) ALPS index","ALPS index, per 1 SD","0.98 (0.88-1.09)","0.693",495,388
+"(b) ALPS index + region FA and MD","ALPS index, per 1 SD","0.96 (0.86-1.08)","0.501",495,388
+"(c) Control index","Control index, per 1 SD","1.09 (0.99-1.21)","0.090",495,388
+"(d) ALPS and control index","ALPS index, per 1 SD","0.95 (0.85-1.06)","0.331",495,388
+"(d) ALPS and control index","Control index, per 1 SD","1.11 (1.00-1.24)","0.055",495,388
+"(d) Difference, ALPS minus control","Difference in log HR","-0.161 (-0.338 to 0.017)","0.076",495,388
